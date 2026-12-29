@@ -1,5 +1,24 @@
-# apsolut: private vault, not in git
+# Local vaults, multi-agent coordination & AI harness configs (local disk only)
 .apsolut/
+.apsolut-agents/
+.apsolut-out/
+AGENTS.md
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.codex/
+.cursor/
+.gemini/
+.windsurf/
+.aider*
+
+# Environment & Cloudflare Wrangler local state
+.env
+.env.*
+!.env.example
+.wrangler/
+.dev.vars
+.dev.vars.*
 
 # Python
 __pycache__/
@@ -7,18 +26,39 @@ __pycache__/
 .venv/
 .pytest_cache/
 .ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
 *.egg-info/
+*.sqlite
 *.sqlite3
 *.db
+*.db-journal
+*.db-wal
+*.db-shm
 
-# Node / Frontend
+# Node / Frontend / Playwright
 node_modules/
 frontend/dist/
 *.tsbuildinfo
+coverage/
 playwright-report/
+blob-report/
 test-results/
+*.actual.png
+*.diff.png
 
-# Runtime / Env / Generated artifacts
-.env
-.env.local
+# Logs, OS, IDE & temporary scratch files
+*.log
+npm-debug.log*
+pnpm-debug.log*
 artifacts/
+scratch/
+tmp/
+.tmp-*
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini

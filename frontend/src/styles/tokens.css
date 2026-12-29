@@ -1,0 +1,88 @@
+/* Refero Reference Lock:
+ * Primary: Axiom — ember-lit machine room (39f9e47d-d764-4326-b9e6-0dea27b9c2e0)
+ * Secondary 1: Gladia 3-column audio workbench (6d43f3e3-039a-4c53-a266-76ade01fd14c)
+ * Secondary 2: ElevenLabs instrument containment (06371bb6) + Braintrust tabular comparisons (a8f6591d)
+ */
+:root {
+  --color-canvas: #090909;
+  --color-well: #0c0c0c;
+  --color-card: #0f0f0f;
+  --color-control: #111111;
+  --color-rule: #1f1f1f;
+  --color-panel-edge: #222222;
+  --color-edge-hover: #2a2a2a;
+
+  --color-text: #fafafa;
+  --color-secondary: #a4a4a4;
+  --color-muted: #7b7b7b;
+  --color-footer-text: #757575;
+
+  /* Action & filament only — never large surface washes */
+  --color-accent: #da5c2b;
+  --color-spark: #f97316;
+
+  /* Diagnostic instrument signals only (Race Map cells, waveform playout cuts, invariant status) */
+  --color-status-ok: #30a46c;
+  --color-status-ok-bg: rgba(48, 164, 108, 0.16);
+  --color-status-guard: #f59e0b;
+  --color-status-guard-bg: rgba(245, 158, 11, 0.16);
+  --color-status-violation: #ef4444;
+  --color-status-violation-bg: rgba(239, 68, 68, 0.20);
+  --color-focus: #2b7fff;
+
+  --font-sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --radius-control: 6px;
+  --radius-inner: 10px;
+  --radius-card: 10.6px;
+  --radius-shell: 16px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--color-canvas);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 1.5px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
