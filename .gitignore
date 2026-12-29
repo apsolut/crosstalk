@@ -1,0 +1,24 @@
+# apsolut: private vault, not in git
+.apsolut/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+*.sqlite3
+*.db
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+playwright-report/
+test-results/
+
+# Runtime / Env / Generated artifacts
+.env
+.env.local
+artifacts/
